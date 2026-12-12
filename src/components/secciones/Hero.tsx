@@ -3,20 +3,20 @@ const Hero = () => {
     <section id="inicio" className="hero">
       <div className="contenedor hero-contenido">
         <div>
-          <span className="ojo-de-texto">Tejido a mano, puntada a puntada</span>
+          <span className="ojo-de-texto">Tejidos a mano, con amor y dedicación.</span>
           <h1 className="hero-titulo">
-            Piezas de lana con <em>alma artesanal</em>
+            Bienvenida <em>a Tulipan Store Ec</em>
           </h1>
           <p className="hero-texto">
-            En Tulipán tejemos amigurumis, carteras, bolsos, accesorios y prendas a pedido. Cada pieza nace de un
-            ovillo de lana y horas de trabajo manual, pensada para durar y para contar una historia.
+            En Tulipán tejemos amigurumis, bolsos, accesorios y prendas a pedido y totalmente personalizadas. Cada pieza nace de un
+            ovillo y horas de trabajo manual, pensada para durar y para hacerte sentir diva y especial en cada momento.
           </p>
           <div className="hero-acciones">
             <a href="#catalogo" className="boton boton-primario">
               Ver catálogo
             </a>
             <a href="#contacto" className="boton boton-secundario">
-              Pedir a medida
+              Personalizado
             </a>
           </div>
         </div>

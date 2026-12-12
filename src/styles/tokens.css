@@ -1,5 +1,6 @@
 :root {
   --color-crema: #fbf6f0;
+  --color-crema-suave: #fffff2;
   --color-crema-oscuro: #f0e6d8;
   --color-texto: #2b2420;
   --color-texto-suave: #6b5f56;
@@ -9,7 +10,11 @@
   --color-salvia: #7c8a6b;
   --color-mostaza: #d9a441;
   --color-borde: #e4d8c8;
-
+  --color-rosa-pastel:#ffdbe0;
+  --color-rosa-pastel2:rgba(251, 246, 240, 0.92);
+  --color-rosa-pastel3:#f3919d;
+  --color-verde-pastel:#d6e8b5;
+  --color-verde-pastel2:#7b9245;
   --fuente-display: 'Fraunces', 'Georgia', serif;
   --fuente-texto: 'Karla', 'Segoe UI', sans-serif;
 
@@ -29,7 +34,7 @@ html {
 }
 
 body {
-  background-color: var(--color-crema);
+  background-color: var(--color-crema-suave);
   color: var(--color-texto);
   font-family: var(--fuente-texto);
   line-height: 1.6;
@@ -40,7 +45,7 @@ h1, h2, h3 {
   font-family: var(--fuente-display);
   font-weight: 600;
   line-height: 1.15;
-  color: var(--color-ciruela);
+  color: var(--color-tulipan);
 }
 
 a {
@@ -67,7 +72,7 @@ img {
 
 .ojo-de-texto {
   font-family: var(--fuente-texto);
-  font-size: 0.78rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -79,8 +84,8 @@ img {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 14px 28px;
-  border-radius: 999px;
+  padding: 15px 15px;
+  border-radius: 10px;
   font-weight: 700;
   font-size: 0.95rem;
   border: 2px solid transparent;
@@ -92,15 +97,15 @@ img {
 }
 
 .boton-primario {
-  background-color: var(--color-ciruela);
+  background-color: var(--color-rosa-pastel3);
   color: var(--color-crema);
   box-shadow: var(--sombra-suave);
 }
 
 .boton-secundario {
   background-color: transparent;
-  border-color: var(--color-ciruela);
-  color: var(--color-ciruela);
+  border-color: var(--color-verde-pastel2);
+  color: var(--color-verde-pastel2);
 }
 
 @media (prefers-reduced-motion: reduce) {

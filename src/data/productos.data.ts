@@ -1,36 +1,44 @@
 import type { Servicio, Testimonio } from '../types/producto.types'
-
+import { iconosCategoria } from '../data/iconosCategoria'
 export const servicios: Servicio[] = [
   {
     id: 'amigurumi',
     nombre: 'Amigurumis',
     descripcion: 'Muñecos y figuras tejidas a crochet, personalizables para regalo o colección.',
-    emoji: '🧸'
+    emoji: iconosCategoria.amigurumi
   },
-  {
-    id: 'cartera',
-    nombre: 'Carteras',
-    descripcion: 'Carteras tejidas con acabados firmes, ideales para el día a día.',
-    emoji: '👜'
-  },
+
   {
     id: 'bolso',
     nombre: 'Bolsos',
     descripcion: 'Bolsos artesanales de mayor tamaño, resistentes y con diseño propio.',
-    emoji: '🧵'
+    emoji: iconosCategoria.bolso
   },
   {
     id: 'accesorio',
     nombre: 'Accesorios',
     descripcion: 'Gorros, bufandas, llaveros y detalles tejidos para complementar cualquier look.',
-    emoji: '🧣'
+    emoji: iconosCategoria.accesorio
   },
   {
     id: 'prenda',
     nombre: 'Prendas',
     descripcion: 'Sweaters, chalecos y piezas de vestir tejidas a medida.',
-    emoji: '🧶'
+    emoji: iconosCategoria.prenda
+  },
+  {
+    id: 'patron',
+    nombre: 'Patrones',
+    descripcion: 'Patrones digitales de crochet para crear tus propias piezas.',
+    emoji: iconosCategoria.patron
   }
+  /* {
+  id: 'cartera',
+  nombre: 'Carteras',
+  descripcion: 'Carteras tejidas con acabados firmes, ideales para el día a día.',
+  emoji: '👜'
+},  
+*/
 ]
 
 export const testimonios: Testimonio[] = [

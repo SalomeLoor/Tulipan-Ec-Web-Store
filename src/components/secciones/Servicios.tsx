@@ -12,9 +12,10 @@ const Servicios = () => {
         <div className="servicios-grid">
           {servicios.map((servicio) => (
             <a key={servicio.id} href="#catalogo" className="servicio-tarjeta">
-              <div className="servicio-emoji">{servicio.emoji}</div>
-              <h3>{servicio.nombre}</h3>
+              <div className="servicio-emoji">{servicio.emoji}<h3>{servicio.nombre}</h3></div>
+              
               <p>{servicio.descripcion}</p>
+
             </a>
           ))}
         </div>

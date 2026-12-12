@@ -1,6 +1,6 @@
 import type { Producto } from '../../types/producto.types'
 import { iconosCategoria } from '../../data/iconosCategoria'
-
+ 
 interface TarjetaProductoProps {
   producto: Producto
 }

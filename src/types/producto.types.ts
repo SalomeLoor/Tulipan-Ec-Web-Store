@@ -1,4 +1,4 @@
-export type CategoriaProducto = 'amigurumi' | 'cartera' | 'bolso' | 'accesorio' | 'prenda'
+export type CategoriaProducto = 'amigurumi' | 'bolso' | 'accesorio' | 'prenda' | 'patron' 
 
 export interface Producto {
   id: string

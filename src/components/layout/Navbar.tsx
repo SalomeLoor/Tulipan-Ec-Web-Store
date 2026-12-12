@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { IconClose, IconMenu, IconUser, ShoppingBag } from '../Icons/Icons'
 
 const enlaces = [
   { etiqueta: 'Servicios', destino: '#servicios' },
@@ -15,10 +16,10 @@ const Navbar = () => {
 
   return (
     <header className="navbar">
+      <div className="navbar-frases">
+        <p>Frases de bienvenida</p>
+      </div>
       <div className="contenedor navbar-contenido">
-        <a href="#inicio" className="navbar-logo">
-          Tulipán
-        </a>
         <nav className="navbar-enlaces">
           {enlaces.map((enlace) => (
             <a key={enlace.destino} href={enlace.destino}>
@@ -32,8 +33,13 @@ const Navbar = () => {
           aria-label="Abrir menú de navegación"
           aria-expanded={menuAbierto}
         >
-          {menuAbierto ? '✕' : '☰'}
+          {menuAbierto ? <IconClose/> : <IconMenu />}
         </button>
+        <img className="logo" src="..\src\assets\logo.png" alt="Logo" />
+        <div className="navbar-iconos">
+          <IconUser />
+        </div>
+
       </div>
       {menuAbierto && (
         <nav className="navbar-menu-movil">

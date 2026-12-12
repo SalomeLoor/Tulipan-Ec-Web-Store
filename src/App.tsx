@@ -24,9 +24,9 @@ const App = () => {
         <HiloDivisor color="var(--color-mostaza)" invertido />
         <Catalogo />
         <HiloDivisor color="var(--color-tulipan)" />
-        <SobreNosotros />
+       {/*<SobreNosotros />
         <Testimonios />
-        <Contacto />
+        <Contacto />*/}
       </main>
       <Footer />
       <BotonWhatsapp />
