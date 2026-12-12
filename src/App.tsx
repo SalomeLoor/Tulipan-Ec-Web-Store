@@ -3,9 +3,6 @@ import Footer from './components/layout/Footer'
 import Hero from './components/secciones/Hero'
 import Servicios from './components/secciones/Servicios'
 import Catalogo from './components/secciones/Catalogo'
-//import SobreNosotros from './components/secciones/SobreNosotros'
-//import Testimonios from './components/secciones/Testimonios'
-//import Contacto from './components/secciones/Contacto'
 import BotonWhatsapp from './components/ui/BotonWhatsapp'
 import HiloDivisor from './components/ui/HiloDivisor'
 import './styles/tokens.css'
@@ -24,9 +21,6 @@ const App = () => {
         <HiloDivisor color="var(--color-mostaza)" invertido />
         <Catalogo />
         <HiloDivisor color="var(--color-tulipan)" />
-       {/*<SobreNosotros />
-        <Testimonios />
-        <Contacto />*/}
       </main>
       <Footer />
       <BotonWhatsapp />

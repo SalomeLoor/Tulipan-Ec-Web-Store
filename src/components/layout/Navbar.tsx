@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { IconClose, IconMenu, IconUser, ShoppingBag } from '../Icons/Icons'
+import { IconClose, IconMenu, IconUser } from '../Icons/Icons'
 
 const enlaces = [
   { etiqueta: 'Servicios', destino: '#servicios' },
